@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%" role="img" aria-label="Susindharan S - Aspiring Software Developer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c14"/>
+      <stop offset="50%" stop-color="#0d1424"/>
+      <stop offset="100%" stop-color="#141028"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="35%" stop-color="#22d3ee"/>
+      <stop offset="70%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4">
+        <animate attributeName="stop-color" values="#06b6d4;#3b82f6;#8b5cf6;#06b6d4" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#3b82f6">
+        <animate attributeName="stop-color" values="#3b82f6;#8b5cf6;#06b6d4;#3b82f6" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#8b5cf6">
+        <animate attributeName="stop-color" values="#8b5cf6;#06b6d4;#3b82f6;#8b5cf6" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="waveLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#22d3ee" stop-opacity="0.7"/>
+      <stop offset="55%" stop-color="#3b82f6" stop-opacity="0.7"/>
+      <stop offset="85%" stop-color="#a855f7" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.28"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="318" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base dark background -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bgGrad)"/>
+
+    <!-- Subtle grid overlay -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#grid)" opacity="0.65"/>
+
+    <!-- Animated ambient glow orbs -->
+    <circle cx="190" cy="70" r="240" fill="url(#glowCyan)">
+      <animate attributeName="cx" values="190;240;190" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="70;105;70" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="980" cy="140" r="260" fill="url(#glowPurple)">
+      <animate attributeName="cx" values="980;930;980" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="140;180;140" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="580" cy="300" r="220" fill="url(#glowBlue)">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Subtle animated bottom waves -->
+    <path d="M 0 282 Q 200 258, 400 282 T 800 282 T 1200 282" fill="none" stroke="url(#waveLine)" stroke-width="1.5" opacity="0.65">
+      <animate attributeName="d"
+        values="M 0 282 Q 200 258, 400 282 T 800 282 T 1200 282;
+                M 0 282 Q 200 302, 400 282 T 800 282 T 1200 282;
+                M 0 282 Q 200 258, 400 282 T 800 282 T 1200 282"
+        dur="9s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 0 296 Q 220 314, 440 296 T 880 296 T 1200 296" fill="none" stroke="url(#waveLine)" stroke-width="1.2" opacity="0.4">
+      <animate attributeName="d"
+        values="M 0 296 Q 220 314, 440 296 T 880 296 T 1200 296;
+                M 0 296 Q 220 278, 440 296 T 880 296 T 1200 296;
+                M 0 296 Q 220 314, 440 296 T 880 296 T 1200 296"
+        dur="11s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Left decorative vertical line -->
+    <rect x="44" y="56" width="3" height="202" rx="1.5" fill="url(#accentBar)" opacity="0.85"/>
+
+    <!-- Terminal prompt pill -->
+    <rect x="68" y="54" width="248" height="30" rx="15" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="88" cy="69" r="4.2" fill="#22d3ee">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="103" y="73.5" font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace" font-size="12.5" fill="#94a3b8">
+      <tspan fill="#22d3ee">~/susindharan-s</tspan>
+      <tspan fill="#64748b"> $ </tspan>
+      <tspan fill="#e2e8f0">whoami</tspan>
+    </text>
+
+    <!-- Main name heading -->
+    <text x="68" y="152" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.2" fill="url(#nameGrad)">
+      Susindharan S
+    </text>
+
+    <!-- Animated gradient accent underline -->
+    <rect x="68" y="172" width="190" height="3.5" rx="1.75" fill="url(#accentBar)"/>
+
+    <!-- Subtitle -->
+    <text x="68" y="212" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#cbd5e1">
+      Aspiring Software Developer  <tspan fill="#22d3ee">•</tspan>  B.E. Computer Science &amp; Engineering
+    </text>
+
+    <!-- Institution & location line -->
+    <text x="68" y="246" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#94a3b8" letter-spacing="0.2">
+      Bannari Amman Institute of Technology (Class of 2028)  <tspan fill="#8b5cf6">|</tspan>  Tamil Nadu, India
+    </text>
+
+    <!-- Floating code card (right side) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -6; 0 0" dur="6s" repeatCount="indefinite"/>
+
+      <!-- Outer glow shadow -->
+      <rect x="798" y="54" width="346" height="206" rx="14" fill="#06b6d4" opacity="0.06"/>
+
+      <!-- Card container -->
+      <rect x="802" y="58" width="338" height="198" rx="12" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.2"/>
+
+      <!-- Top bar -->
+      <rect x="802" y="58" width="338" height="32" rx="12" fill="#111827" fill-opacity="0.95"/>
+      <rect x="802" y="78" width="338" height="12" fill="#111827" fill-opacity="0.95"/>
+      <line x1="802" y1="90" x2="1140" y2="90" stroke="#1e293b" stroke-width="1"/>
+
+      <!-- Window dots -->
+      <circle cx="822" cy="74" r="4.5" fill="#f43f5e" opacity="0.85"/>
+      <circle cx="838" cy="74" r="4.5" fill="#f59e0b" opacity="0.85"/>
+      <circle cx="854" cy="74" r="4.5" fill="#22c55e" opacity="0.85"/>
+      <text x="971" y="78" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.5" fill="#64748b">profile.js</text>
+
+      <!-- Code lines -->
+      <g font-family="'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace" font-size="12.5">
+        <text x="822" y="117">
+          <tspan fill="#c084fc">const</tspan>
+          <tspan fill="#e2e8f0"> developer = {</tspan>
+        </text>
+        <text x="822" y="139">
+          <tspan fill="#60a5fa">  name</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#67e8f9">"Susindharan S"</tspan><tspan fill="#94a3b8">,</tspan>
+        </text>
+        <text x="822" y="161">
+          <tspan fill="#60a5fa">  degree</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#67e8f9">"B.E. CSE '28"</tspan><tspan fill="#94a3b8">,</tspan>
+        </text>
+        <text x="822" y="183">
+          <tspan fill="#60a5fa">  stack</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#a5b4fc">"C++"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#a5b4fc">"Python"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#a5b4fc">"MERN"</tspan><tspan fill="#94a3b8">],</tspan>
+        </text>
+        <text x="822" y="205">
+          <tspan fill="#60a5fa">  goal</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#67e8f9">"Software Developer"</tspan><tspan fill="#94a3b8">,</tspan>
+        </text>
+        <text x="822" y="227">
+          <tspan fill="#60a5fa">  based</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#67e8f9">"Tamil Nadu, India"</tspan>
+        </text>
+        <text x="822" y="246">
+          <tspan fill="#e2e8f0">};</tspan>
+          <tspan fill="#22d3ee">
+            <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+            _
+          </tspan>
+        </text>
+      </g>
+    </g>
+
+    <!-- Subtle glowing corner accents -->
+    <circle cx="772" cy="84" r="2.2" fill="#22d3ee" opacity="0.7">
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1160" cy="240" r="2.5" fill="#a855f7" opacity="0.7">
+      <animate attributeName="opacity" values="0.8;0.25;0.8" dur="4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>
+
+

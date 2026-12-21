@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 124" width="100%" height="100%" role="img" aria-label="Engineering Mindset: Build thoughtfully, learn continuously, and write code that solves real problems.">
+  <defs>
+    <linearGradient id="qBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#141128"/>
+    </linearGradient>
+
+    <linearGradient id="qBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <linearGradient id="qBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+
+    <linearGradient id="qLabel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="1" y="1" width="958" height="122" rx="14" fill="url(#qBg)" stroke="url(#qBorder)" stroke-width="1.2"/>
+
+  <!-- Left glowing accent bar -->
+  <rect x="1" y="16" width="4.5" height="92" rx="2.25" fill="url(#qBar)">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Decorative quote mark -->
+  <text x="36" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="86" font-weight="700" fill="#22d3ee" opacity="0.16">“</text>
+
+  <!-- Label -->
+  <text x="480" y="42" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="url(#qLabel)">
+    // ENGINEERING MINDSET
+  </text>
+
+  <!-- Quote text -->
+  <text x="480" y="76" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20.5" font-weight="600" fill="#f1f5f9">
+    “Build thoughtfully, learn continuously, and write code that solves real problems.”
+  </text>
+
+  <!-- Subtle bottom progress line -->
+  <line x1="360" y1="98" x2="600" y2="98" stroke="url(#qBorder)" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+  <circle cx="480" cy="98" r="2.5" fill="#22d3ee">
+    <animate attributeName="cx" values="380;580;380" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="fill" values="#22d3ee;#60a5fa;#a855f7;#22d3ee" dur="7s" repeatCount="indefinite"/>
+  </circle>
+</svg>
